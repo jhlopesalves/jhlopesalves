@@ -5,13 +5,10 @@
 </picture>
 </a>
 
-These lines are a concordance: occurrences of a word set one under another, each with its context. It is a basic tool of corpus linguistics, the field that led me to data and software. This one searches my own published writing; click it and try another word.
+Hi, I'm Jhonatan, a linguist, data scientist and developer in Belo Horizonte, Brazil. Most of my work combines statistics, machine learning, human language and software. I write mainly in Python, with Rust, TypeScript and SQL when a project calls for them.
 
-The projects here are built in the same spirit, so that a result can be traced to its data and its code.
+I'm the creator of **[CorpusWright](https://jhlopesalves.com/CorpusWright/)**, a desktop application for corpus linguistics. It prepares collections of texts, measures how words are used and distributed across them, and takes you back from any count to the passages behind it.
 
-**[CorpusWright](https://github.com/jhlopesalves/CorpusWright)**, which I created and develop, is a desktop application for corpus analysis. It prepares collections of texts, describes them statistically and opens the passages behind each count.
+I also publish **[DataVerso](https://github.com/jhlopesalves/DataVerso)**, a series in which I take everyday questions and try to answer them with data, using whatever the question needs: statistical inference, regression, machine learning or simply a good plot. New editions come out on my [LinkedIn](https://www.linkedin.com/in/jhlopesalves).
 
-**[DataVerso](https://github.com/jhlopesalves/DataVerso)** is my series of short data analyses. Each one takes an everyday question and publishes the answer with its code, its figures and its limitations.
-
-**Data:** Python, SQL, pandas, NumPy, statsmodels, scikit-learn, Matplotlib, Plotly<br>
-**Software:** Rust, TypeScript, Tauri, SQLite, automated tests
+The picture above is a [concordance](https://en.wikipedia.org/wiki/Key_Word_in_Context): each line shows the same word in its immediate context, aligned so that patterns of use become visible. The lines come from my own published writing, and you can search that corpus for any other word on [my website](https://jhlopesalves.com/).
